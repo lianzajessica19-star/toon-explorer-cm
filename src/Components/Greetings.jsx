@@ -1,6 +1,5 @@
-import React, { useState } from "react";
-
-const Greetings = ({ pageTitle, greetingFrom, defaultInput, defaultEmail }) => {
+  import React, { useState } from "react";
+  const Greetings = ({ pageTitle, greetingFrom, defaultInput, defaultEmail }) => {
   const [inputValue, setInputValue] = useState(defaultInput || "");
   const [emailValue, setEmailValue] = useState(defaultEmail || "");
 
